@@ -8,7 +8,7 @@ Front End:
 HTML5, AngularJS1.6, Bootstrap CSS
 
 Server:
-PHP5.5--due to host server
+Node.js version 6
 
 Backend/Databse will be using:
 MYSQL5.6.32--due to host server
