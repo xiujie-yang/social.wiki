@@ -13,5 +13,4 @@ Node.js version 6
 Backend/Databse will be using:
 MYSQL5.6.32--due to host server
 
-Tools:
-PHPStorm
+Hosting: Redhat Openshift
